@@ -19,8 +19,8 @@
     "@tailwindcss/vite": "^4.3.5",
     "@vitejs/plugin-vue": "^6.1.2",
     "eslint": "^10.17.0",
-    "eslint-plugin-vue": "^10.13.0",
-    "globals": "^17.15.0",
+    "eslint-plugin-vue": "^10.14.0",
+    "globals": "^17.15.1",
     "tailwindcss": "^4.3.5",
     "tailwindcss-primeui": "^0.6.1",
     "vite": "^8.4.5",
@@ -30,5 +30,5 @@
   "browserslist": [
     "> 2%"
   ],
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.30.1"
 }
